@@ -898,7 +898,7 @@
       "description": "Chaos Cupid is a dark fantasy, occult tarot-themed multiplayer party card game for 3-5 players that blends the chaotic humor of social judging games with a striking gothic aesthetic. Set around an atmospheric, candlelit tabletop adorned with crimson, black, and antique gold details, players take turns navigating distinct phases, playing Perk cards to pitch desirable traits and throwing Red Flag cards to sabotage rivals, before entering the Judging Phase to win over the rotating Judge. Powered by Unity 6, the game brings classic tarot mysticism to life with 3D-modeled cards, custom arena skins, dynamic candle turn indicators, and mesmerizing miasma fire shader effects.",
       "cover": "assets/unnamed-1-mxwy7zl0-o.webp",
       "sortOrder": 4,
-      "published": false,
+      "published": true,
       "gallery": [
         {
           "image": "assets/bg-candlesticks1-mxwy6a0c-1.webp",

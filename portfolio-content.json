@@ -407,7 +407,7 @@
       "subtitle": "Character concept · Sprite assets · Animation · Cutscenes",
       "description": "A portfolio selection from Anima: The Fallen Heroes & Mystic Forest, documenting visual development from character concepts to in-game sprites, animation, gameplay imagery, and cinematic story illustrations. The work shows how character design and motion support the game's atmosphere and narrative.",
       "cover": "assets/cutscene1-mwsykcwc-6.webp",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "published": true,
       "gallery": [
         {
@@ -587,7 +587,7 @@
       "subtitle": "Company project · Prototype",
       "description": "My visual contribution includes character illustrations, sprite sheets, and animation assets created with the game team. This case study presents selected work-in-progress boards rather than a playable build.",
       "cover": "assets/illustration9-mwsukri3-2.webp",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "published": true,
       "gallery": [
         {
@@ -694,7 +694,7 @@
       "subtitle": "Personal project · First-person survival horror",
       "description": "A first-person survival horror game developed in Unity. I built gameplay systems in C#, including player controls, enemy AI, inventory, and environmental interactions, while shaping the experience through level design, scene management, and story-driven horror. The selected screens show the atmosphere and gameplay spaces created for the project.",
       "cover": "paranoia-03",
-      "sortOrder": 3,
+      "sortOrder": 5,
       "published": true,
       "gallery": [
         {
@@ -772,7 +772,7 @@
       "subtitle": "Company project · Mobile math puzzle · Google Play",
       "description": "Digtrix is a mobile math-based crossword puzzle game developed with Unity and C#. I engineered the game as part of the company team, contributing from the initial concept through deployment. The game is available on Google Play.",
       "cover": "assets/chatgpt-image-apr-21-2026-10-31-13-am-mwvhe2or-1.webp",
-      "sortOrder": 4,
+      "sortOrder": 6,
       "published": true,
       "gallery": [
         {
@@ -831,7 +831,7 @@
       "subtitle": "Company project · Mobile word puzzle · Google Play",
       "description": "MataKata is a classic crossword-style word game for mobile. As part of the company team, I completed the game's mechanics using Unity and C#. The showcase brings together the game's interface and selected word-puzzle gameplay screens. Available on Google Play.",
       "cover": "matakata-04",
-      "sortOrder": 5,
+      "sortOrder": 7,
       "published": true,
       "gallery": [
         {
@@ -881,6 +881,196 @@
               2,
               3,
               4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaoscupid",
+      "title": "Chaos Cupid",
+      "shortTitle": "Chaos Cupid",
+      "category": "development",
+      "year": "2025",
+      "role": "Game Developer",
+      "contribution": "Game development · Unity and C# · Game Design",
+      "subtitle": "Company project · Mobile Card Game · Google Play",
+      "description": "Chaos Cupid is a dark fantasy, occult tarot-themed multiplayer party card game for 3-5 players that blends the chaotic humor of social judging games with a striking gothic aesthetic. Set around an atmospheric, candlelit tabletop adorned with crimson, black, and antique gold details, players take turns navigating distinct phases, playing Perk cards to pitch desirable traits and throwing Red Flag cards to sabotage rivals, before entering the Judging Phase to win over the rotating Judge. Powered by Unity 6, the game brings classic tarot mysticism to life with 3D-modeled cards, custom arena skins, dynamic candle turn indicators, and mesmerizing miasma fire shader effects.",
+      "cover": "assets/unnamed-1-mxwy7zl0-o.webp",
+      "sortOrder": 4,
+      "published": false,
+      "gallery": [
+        {
+          "image": "assets/bg-candlesticks1-mxwy6a0c-1.webp",
+          "caption": "BG_CandleSticks1",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/bg-candlesticks2-mxwy6a0j-2.webp",
+          "caption": "BG_CandleSticks2",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/bg-candlesticks3-mxwy6a0r-3.webp",
+          "caption": "BG_CandleSticks3",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/bg-candlesticks4-mxwy6a0z-4.webp",
+          "caption": "BG_CandleSticks4",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/cardtemplateuv-mxwy6ao0-5.webp",
+          "caption": "cardtemplateUV",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/cardtemplateuvred2-mxwy6b30-6.webp",
+          "caption": "cardtemplateUVRed2",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-29-2026-11-09-18-am-mxwy6b70-7.webp",
+          "caption": "ChatGPT Image Apr 29, 2026, 11_09_18 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-29-2026-11-12-04-am-mxwy6bb1-8.webp",
+          "caption": "ChatGPT Image Apr 29, 2026, 11_12_04 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-29-2026-11-20-47-am-mxwy6bet-9.webp",
+          "caption": "ChatGPT Image Apr 29, 2026, 11_20_47 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-29-2026-11-32-06-am-mxwy6bj6-a.webp",
+          "caption": "ChatGPT Image Apr 29, 2026, 11_32_06 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-30-2026-09-17-42-am-mxwy6bnc-b.webp",
+          "caption": "ChatGPT Image Apr 30, 2026, 09_17_42 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-30-2026-09-19-42-am-mxwy6brf-c.webp",
+          "caption": "ChatGPT Image Apr 30, 2026, 09_19_42 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-30-2026-09-21-31-am-mxwy6bv3-d.webp",
+          "caption": "ChatGPT Image Apr 30, 2026, 09_21_31 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-apr-30-2026-09-23-59-am-mxwy6byn-e.webp",
+          "caption": "ChatGPT Image Apr 30, 2026, 09_23_59 AM",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/chatgpt-image-feb-6-2026-01-46-57-pm-mxwy6c2o-f.webp",
+          "caption": "ChatGPT Image Feb 6, 2026, 01_46_57 PM",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/chatgpt-image-feb-9-2026-01-31-15-pm-mxwy6c8r-g.webp",
+          "caption": "ChatGPT Image Feb 9, 2026, 01_31_15 PM",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/chatgpt-image-may-7-2026-10-06-24-am-mxwy6ce4-h.webp",
+          "caption": "ChatGPT Image May 7, 2026, 10_06_24 AM",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/gamebgoffcandledarker-mxwy6clp-i.webp",
+          "caption": "GameBgOffCandledarker",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/gameplayss-mxwy6cpu-j.webp",
+          "caption": "gameplaySS",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/judgehud-mxwy6ctl-k.webp",
+          "caption": "JudgeHUD",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/leftplayerhud-mxwy6czu-l.webp",
+          "caption": "LeftPlayerHUD",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/rightplayerhud-mxwy6d6k-m.webp",
+          "caption": "RightPlayerHUD",
+          "type": "Game Asset"
+        },
+        {
+          "image": "assets/skillss-mxwy6day-n.webp",
+          "caption": "skillSS",
+          "type": "Gameplay Capture"
+        },
+        {
+          "image": "assets/unnamed-1-mxwy7zl0-o.webp",
+          "caption": "unnamed (1)",
+          "type": "Other"
+        }
+      ],
+      "detail": {
+        "narrativeTitle": "Mobile Card Game",
+        "narrative": "Gather around the candlelit table,welcome to Chaos Cupid. Three until five souls summon Perks to craft the perfect match while hurling Red Flags to sabotage their rivals, all beneath the watchful glow of trembling flames. When the smoke clears, the Judge delivers the final verdict: will your pitch win their heart, or be consumed by the chaos?",
+        "sections": [
+          {
+            "title": "TITLE",
+            "subtitle": "Chaos Cupid",
+            "layout": "wide",
+            "videoSource": "local",
+            "images": [
+              23
+            ]
+          },
+          {
+            "title": "GAME SHOWCASE",
+            "subtitle": "Chaos Cupid",
+            "layout": "wide",
+            "videoSource": "local",
+            "images": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              18,
+              22
+            ]
+          },
+          {
+            "title": "GAME ASSET",
+            "subtitle": "Chaos Cupid",
+            "layout": "asset-grid",
+            "videoSource": "local",
+            "images": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              14,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21
             ]
           }
         ]
